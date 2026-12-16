@@ -1,0 +1,21 @@
+Accession_Number,Description,Organism,Molecule_Type,Sequence_Length,Genes_Annotated,HBB_Annotated,Feature_Types,Ambiguous_Bases,Beta_Thalassemia_Mention
+AY341056.1,"Homo sapiens hemoglobin beta chain (HBB) gene, beta-thalassemia allele, partial cds",Homo sapiens,DNA,371,HBB,True,"CDS, exon, gene, mRNA, regulatory, source, variation",0,True
+U01317.1,Human beta globin region on chromosome 11,Homo sapiens,DNA,73308,"HBB, HBB thalassemia, HBD, HBE1, HBG1, HBG2",True,"CDS, exon, gene, mRNA, misc_difference, old_sequence, precursor_RNA, repeat_region, source, unsure, variation",0,True
+L48220.1,"Homo sapiens beta-globin (HBB) gene, with a 1 bp (t) deletion mutation FS37G at bp 457 resulting in beta-thalassemia, (J00179 bases 61971-63802)",Homo sapiens,DNA,1831,HBB,True,"CDS, exon, gene, intron, primer_bind, source, variation",0,True
+L48219.1,"Homo sapiens beta-globin (HBB) gene, with a 1 bp (g) insertion mutation FS21G at base 279 resulting in beta-thalassemia, (J00179 bases 61971-63802)",Homo sapiens,DNA,1833,HBB,True,"CDS, exon, gene, intron, primer_bind, source, variation",0,True
+L48932.1,"Homo sapiens beta-globin (HBB) gene, with t to c mutation L114P resulting in dominant beta-thalassemia intermedia, (J00179 bases 61971-63802)",Homo sapiens,DNA,1832,HBB,True,"CDS, exon, gene, intron, source, variation",0,True
+M36640.1,Human beta hemoglobin gene Azerbaidzhan beta-thalassemia mutant,Homo sapiens,DNA,2149,HBB,True,"CDS, exon, gene, intron, prim_transcript, source, variation",0,True
+L48218.1,"Homo sapiens beta-globin (HBB) gene, with a 1 bp (t) insertion mutation FS10C at base 246 resulting in beta-thalassemia (J00179 bases 61971-63802)",Homo sapiens,DNA,1833,HBB,True,"CDS, exon, gene, intron, source, variation",0,True
+L48221.1,"Homo sapiens beta-globin (HBB) gene, with g to a mutation W37X resulting in premature stop and beta-thalassemia (J00179 bases 61971-63802)",Homo sapiens,DNA,1832,HBB,True,"CDS, exon, gene, intron, primer_bind, source, variation",0,True
+AY128651.1,"Homo sapiens beta-globin beta thalassemia variant (HBB) gene, complete sequence",Homo sapiens,DNA,630,HBB,True,"exon, gene, misc_feature, source, variation",0,True
+AY128650.1,"Homo sapiens beta-globin beta thalassemia variant (HBB) gene, complete sequence",Homo sapiens,DNA,1783,HBB,True,"exon, gene, misc_feature, source, variation",1,True
+ON584462.1,"Homo sapiens isolate 33 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",3,False
+ON584461.1,"Homo sapiens isolate 32 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",3,False
+ON584460.1,"Homo sapiens isolate 31 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",2,False
+ON584459.1,"Homo sapiens isolate 30 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",0,False
+ON584457.1,"Homo sapiens isolate 28 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",3,False
+ON584456.1,"Homo sapiens isolate 27 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",2,False
+ON584454.1,"Homo sapiens isolate 25 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",3,False
+ON584453.1,"Homo sapiens isolate 24 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",2,False
+ON584452.1,"Homo sapiens isolate 23 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",3,False
+ON584451.1,"Homo sapiens isolate 22 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,"CDS, gene, mRNA, source",3,False

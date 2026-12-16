@@ -1,0 +1,175 @@
+Accession_Number,Description,Organism,Molecule_Type,Sequence_Length,Gene_Annotations,HBB_Annotated,HBB_Feature_Count,Variation_Feature_Count,Variation_Annotated,Beta_Thalassemia_Mention,Isolate_Information,Strain_Information,Ambiguous_Bases,Record_Category,Clinical_Label
+NG_059281.1,"Homo sapiens hemoglobin subunit beta (HBB), RefSeqGene (LRG_1232) on chromosome 11",Homo sapiens,DNA,10106,HBB,True,45,0,False,False,,,0,REFERENCE_SEQUENCE,NOT ASSIGNED
+NM_000518.5,"Homo sapiens hemoglobin subunit beta (HBB), mRNA",Homo sapiens,mRNA,628,HBB,True,47,0,False,False,,,0,REFERENCE_SEQUENCE,NOT ASSIGNED
+PZ778006.1,"Homo sapiens isolate IVS-II-654 hemoglobin subunit beta (HBB) gene, intron",Homo sapiens,DNA,359,HBB,True,2,0,False,False,IVS-II-654,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+NG_000007.3,"Homo sapiens beta globin region (HBB@); and beta globin locus transcript 3 (BGLT3); and hemoglobin subunit delta (HBD); and hemoglobin subunit epsilon 1 (HBE1); and hemoglobin subunit gamma 1 (HBG1); and hemoglobin subunit gamma 2 (HBG2), RefSeqGene on chromosome 11",Homo sapiens,DNA,81706,"BGLT3, HBB, HBBP1, HBD, HBE1, HBG1, HBG2, OR51AB1P",True,42,0,False,False,,,0,REFERENCE_SEQUENCE,NOT ASSIGNED
+PP393434.1,"Homo sapiens isolate r100 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r100,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393433.1,"Homo sapiens isolate r99 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r99,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393432.1,"Homo sapiens isolate r98 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r98,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393431.1,"Homo sapiens isolate r97 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r97,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393430.1,"Homo sapiens isolate r96 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r96,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393429.1,"Homo sapiens isolate r95 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r95,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393428.1,"Homo sapiens isolate r94 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r94,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393427.1,"Homo sapiens isolate r93 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r93,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393426.1,"Homo sapiens isolate r92 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r92,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393425.1,"Homo sapiens isolate r91 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r91,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393424.1,"Homo sapiens isolate r90 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r90,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393423.1,"Homo sapiens isolate r89 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r89,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393422.1,"Homo sapiens isolate r88 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r88,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393421.1,"Homo sapiens isolate r87 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r87,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393420.1,"Homo sapiens isolate r86 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r86,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393419.1,"Homo sapiens isolate r85 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r85,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393418.1,"Homo sapiens isolate r84 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r84,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393417.1,"Homo sapiens isolate r83 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r83,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393416.1,"Homo sapiens isolate r82 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r82,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393415.1,"Homo sapiens isolate r81 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r81,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393414.1,"Homo sapiens isolate r80 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r80,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393413.1,"Homo sapiens isolate r79 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r79,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393412.1,"Homo sapiens isolate r78 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r78,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393411.1,"Homo sapiens isolate r77 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r77,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393410.1,"Homo sapiens isolate r76 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r76,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393409.1,"Homo sapiens isolate r75 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r75,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393408.1,"Homo sapiens isolate r74 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r74,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393407.1,"Homo sapiens isolate r73 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r73,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393406.1,"Homo sapiens isolate r72 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r72,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393405.1,"Homo sapiens isolate r71 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r71,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393404.1,"Homo sapiens isolate r70 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r70,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393403.1,"Homo sapiens isolate r69 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r69,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393402.1,"Homo sapiens isolate r68 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r68,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393401.1,"Homo sapiens isolate r67 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r67,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393400.1,"Homo sapiens isolate r66 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r66,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393399.1,"Homo sapiens isolate r65 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r65,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393398.1,"Homo sapiens isolate r64 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r64,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393397.1,"Homo sapiens isolate r63 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r63,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393396.1,"Homo sapiens isolate r62 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r62,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393395.1,"Homo sapiens isolate r61 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r61,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393394.1,"Homo sapiens isolate r60 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r60,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393393.1,"Homo sapiens isolate r59 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r59,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393392.1,"Homo sapiens isolate r58 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r58,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393391.1,"Homo sapiens isolate r57 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r57,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393390.1,"Homo sapiens isolate r56 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r56,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393389.1,"Homo sapiens isolate r55 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r55,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393388.1,"Homo sapiens isolate r54 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r54,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393387.1,"Homo sapiens isolate r53 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r53,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393386.1,"Homo sapiens isolate r52 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r52,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393385.1,"Homo sapiens isolate r51 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r51,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393384.1,"Homo sapiens isolate r50 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r50,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393383.1,"Homo sapiens isolate r49 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r49,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393382.1,"Homo sapiens isolate r48 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r48,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393381.1,"Homo sapiens isolate r47 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r47,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393380.1,"Homo sapiens isolate r46 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r46,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393379.1,"Homo sapiens isolate r45 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r45,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393378.1,"Homo sapiens isolate r44 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r44,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393377.1,"Homo sapiens isolate r43 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r43,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393376.1,"Homo sapiens isolate r42 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r42,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393375.1,"Homo sapiens isolate r41 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r41,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393374.1,"Homo sapiens isolate r40 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r40,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393373.1,"Homo sapiens isolate r39 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r39,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393372.1,"Homo sapiens isolate r38 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r38,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393371.1,"Homo sapiens isolate r37 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r37,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393370.1,"Homo sapiens isolate r36 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r36,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393369.1,"Homo sapiens isolate r35 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r35,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393368.1,"Homo sapiens isolate r34 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r34,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393367.1,"Homo sapiens isolate r33 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r33,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393366.1,"Homo sapiens isolate r32 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r32,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393365.1,"Homo sapiens isolate r31 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r31,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393364.1,"Homo sapiens isolate r30 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r30,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393363.1,"Homo sapiens isolate r29 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r29,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393362.1,"Homo sapiens isolate r28 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r28,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393361.1,"Homo sapiens isolate r27 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r27,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393360.1,"Homo sapiens isolate r26 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r26,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393359.1,"Homo sapiens isolate r25 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r25,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393358.1,"Homo sapiens isolate r24 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r24,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393357.1,"Homo sapiens isolate r23 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r23,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393356.1,"Homo sapiens isolate r22 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r22,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393355.1,"Homo sapiens isolate r21 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r21,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393354.1,"Homo sapiens isolate r20 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r20,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393353.1,"Homo sapiens isolate r19 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r19,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393352.1,"Homo sapiens isolate r18 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r18,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393351.1,"Homo sapiens isolate r17 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r17,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393350.1,"Homo sapiens isolate r16 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r16,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393349.1,"Homo sapiens isolate r15 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r15,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393348.1,"Homo sapiens isolate r14 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r14,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393347.1,"Homo sapiens isolate r13 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r13,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393346.1,"Homo sapiens isolate r12 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r12,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393345.1,"Homo sapiens isolate r11 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r11,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393344.1,"Homo sapiens isolate r10 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r10,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393343.1,"Homo sapiens isolate r9 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r9,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393342.1,"Homo sapiens isolate r8 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r8,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393341.1,"Homo sapiens isolate r7 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r7,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393340.1,"Homo sapiens isolate r6 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r6,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393339.1,"Homo sapiens isolate r5 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r5,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393338.1,"Homo sapiens isolate r4 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r4,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393337.1,"Homo sapiens isolate r3 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r3,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393336.1,"Homo sapiens isolate r2 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r2,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+PP393335.1,"Homo sapiens isolate r1 hemoglobin subunit beta (HBB) gene, partial cds",Homo sapiens,DNA,936,HBB,True,3,0,False,False,r1,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584462.1,"Homo sapiens isolate 33 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,33,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584461.1,"Homo sapiens isolate 32 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,32,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584460.1,"Homo sapiens isolate 31 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,31,,2,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584459.1,"Homo sapiens isolate 30 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,30,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584457.1,"Homo sapiens isolate 28 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,28,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584456.1,"Homo sapiens isolate 27 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,27,,2,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584454.1,"Homo sapiens isolate 25 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,25,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584453.1,"Homo sapiens isolate 24 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,24,,2,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584452.1,"Homo sapiens isolate 23 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,23,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584451.1,"Homo sapiens isolate 22 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,22,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584450.1,"Homo sapiens isolate 21 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,21,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584449.1,"Homo sapiens isolate 20 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,20,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584447.1,"Homo sapiens isolate 18 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,18,,1,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584446.1,"Homo sapiens isolate 17 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,17,,1,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584445.1,"Homo sapiens isolate 16 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,16,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584444.1,"Homo sapiens isolate 15 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,15,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584443.1,"Homo sapiens isolate 14 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,14,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584442.1,"Homo sapiens isolate 13 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,13,,2,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584441.1,"Homo sapiens isolate 12 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,12,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584438.1,"Homo sapiens isolate 9 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,9,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584437.1,"Homo sapiens isolate 8 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,8,,2,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584436.1,"Homo sapiens isolate 7 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,7,,2,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584433.1,"Homo sapiens isolate 4 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,4,,2,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584432.1,"Homo sapiens isolate 3 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,3,,2,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+ON584430.1,"Homo sapiens isolate 1 hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,599,HBB,True,3,0,False,False,1,,3,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+MT941913.1,"UNVERIFIED: Homo sapiens isolate TM24 beta-globin (HBB) gene, partial sequence",Homo sapiens,DNA,1610,HBB,True,1,0,False,False,TM24,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+MT941912.1,"UNVERIFIED: Homo sapiens isolate TM23 beta-globin (HBB) gene, partial sequence",Homo sapiens,DNA,1592,HBB,True,1,0,False,False,TM23,,1,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+MT941911.1,"UNVERIFIED: Homo sapiens isolate TM2 beta-globin (HBB) gene, partial sequence",Homo sapiens,DNA,1593,HBB,True,1,0,False,False,TM2,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+MT941910.1,"UNVERIFIED: Homo sapiens isolate TM1 beta-globin (HBB) gene, partial sequence",Homo sapiens,DNA,1587,HBB,True,1,0,False,False,TM1,,0,ISOLATE_SEQUENCE_UNLABELLED,NOT ASSIGNED
+EU863596.1,"Homo sapiens beta globin chain (HBB) gene, HBB -90 (C->T) allele, promoter region, exons 1, 2 and partial cds",Homo sapiens,DNA,592,HBB,True,7,1,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+AY356351.1,"Homo sapiens mutant hemoglobin beta chain (HBB) gene, partial cds",Homo sapiens,DNA,675,HBB,True,8,2,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+AY341056.1,"Homo sapiens hemoglobin beta chain (HBB) gene, beta-thalassemia allele, partial cds",Homo sapiens,DNA,371,HBB,True,6,2,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+HQ174213.1,"Homo sapiens hemoglobin beta chain (HBB) gene, HBB-468 bp deletion allele, exons 1, 2 and partial cds",Homo sapiens,DNA,695,HBB,True,7,3,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+DQ659148.1,"Homo sapiens hemoglobin (HBB) gene, promoter region, exons 1, 2 and partial cds",Homo sapiens,DNA,646,HBB,True,8,1,True,False,,,0,VARIATION_ANNOTATION_ONLY,NOT ASSIGNED
+AY013302.1,"Homo sapiens beta-globin (HBB) gene, HBB-YN-7 allele, partial cds",Homo sapiens,DNA,1466,HBB,True,3,0,False,True,,,0,DISEASE_MENTION_ONLY,NOT ASSIGNED
+AY013301.1,"Homo sapiens mutant beta-globin (HBB) gene, HBB-YN-8 allele, partial cds",Homo sapiens,DNA,1466,HBB,True,3,0,False,True,,,0,DISEASE_MENTION_ONLY,NOT ASSIGNED
+AY013300.1,"Homo sapiens mutant beta-globin (HBB) gene, exon 3 and partial cds",Homo sapiens,DNA,425,HBB,True,4,0,False,True,,,0,DISEASE_MENTION_ONLY,NOT ASSIGNED
+AY013299.1,"Homo sapiens mutant beta-globin (HBB) gene, HBB-YN-6 allele, exon 1 and partial cds",Homo sapiens,DNA,233,HBB,True,4,0,False,False,,,0,OTHER_HBB_SEQUENCE,NOT ASSIGNED
+AF305829.1,"Homo sapiens mutant beta-globin (HBB) gene, HBB-YN-2 allele, partial cds",Homo sapiens,DNA,363,HBB,True,3,0,False,True,,,0,DISEASE_MENTION_ONLY,NOT ASSIGNED
+JX645480.1,"Homo sapiens hemoglobin beta (HBB) gene, exon 1 and partial cds",Homo sapiens,DNA,380,HBB,True,6,0,False,False,,,0,OTHER_HBB_SEQUENCE,NOT ASSIGNED
+JX645479.1,"Homo sapiens chromosome 11 hemoglobin beta (HBB) gene, exon 1 and partial cds",Homo sapiens,DNA,272,HBB,True,8,2,True,False,,,0,VARIATION_ANNOTATION_ONLY,NOT ASSIGNED
+JX440362.1,"Homo sapiens hemoglobin beta (HBB) gene, intron 1 and partial cds",Homo sapiens,DNA,229,HBB,True,5,1,True,False,,,0,VARIATION_ANNOTATION_ONLY,NOT ASSIGNED
+DQ118155.1,"Homo sapiens hemoglobin beta chain (HBB) gene, HBB-IVS-II-666 (T-->C) allele, exon 3 and partial cds",Homo sapiens,DNA,420,HBB,True,6,1,True,False,,,0,VARIATION_ANNOTATION_ONLY,NOT ASSIGNED
+U01317.1,Human beta globin region on chromosome 11,Homo sapiens,DNA,73308,"HBB, HBB thalassemia, HBD, HBE1, HBG1, HBG2",True,14,73,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+EF450778.1,"Homo sapiens beta globin chain (HBB) gene, complete cds",Homo sapiens,DNA,1993,HBB,True,10,4,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+AY163866.1,"Homo sapiens beta globin chain variant (HBB) gene, HBB-O-Arab allele, complete cds",Homo sapiens,DNA,1688,HBB,True,12,6,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+AF527577.1,"Homo sapiens beta globin mutant (HBB) gene, complete cds",Homo sapiens,DNA,1606,HBB,True,9,2,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+AF358870.1,"Homo sapiens truncated hemoglobin beta chain (HBB) gene, complete cds",Homo sapiens,DNA,606,HBB,True,6,1,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+AF319479.1,"Homo sapiens truncated beta-globin (HBB) gene, HBB-YN-5 allele, complete cds",Homo sapiens,DNA,441,HBB,True,3,0,False,True,,,0,DISEASE_MENTION_ONLY,NOT ASSIGNED
+AF319478.1,"Homo sapiens truncated beta-globin (HBB) gene, HBB-YN-3 allele, complete cds",Homo sapiens,DNA,93,HBB,True,3,0,False,True,,,0,DISEASE_MENTION_ONLY,NOT ASSIGNED
+AF319477.1,"Homo sapiens truncated beta-globin (HBB) gene, HBB-YN-4 allele, complete cds",Homo sapiens,DNA,441,HBB,True,3,0,False,True,,,0,DISEASE_MENTION_ONLY,NOT ASSIGNED
+AY027509.1,"Homo sapiens mutant beta globin (HBB) gene, promoter and complete cds",Homo sapiens,DNA,672,HBB,True,6,2,True,False,,,0,VARIATION_ANNOTATION_ONLY,NOT ASSIGNED
+AF305716.1,"Homo sapiens truncated beta-globin (HBB) gene, HBB-YN-1 allele, complete cds",Homo sapiens,DNA,348,HBB,True,3,0,False,False,,,0,OTHER_HBB_SEQUENCE,NOT ASSIGNED
+AF083884.1,"Homo sapiens mutant beta-globin (HBB) gene, complete cds",Homo sapiens,DNA,1465,HBB,True,4,1,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+AF059180.1,"Homo sapiens mutant beta-globin (HBB) gene, complete cds",Homo sapiens,DNA,1552,HBB,True,5,1,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+L48219.1,"Homo sapiens beta-globin (HBB) gene, with a 1 bp (g) insertion mutation FS21G at base 279 resulting in beta-thalassemia, (J00179 bases 61971-63802)",Homo sapiens,DNA,1833,HBB,True,8,1,True,True,Ashkenazi Jew,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+L48218.1,"Homo sapiens beta-globin (HBB) gene, with a 1 bp (t) insertion mutation FS10C at base 246 resulting in beta-thalassemia (J00179 bases 61971-63802)",Homo sapiens,DNA,1833,HBB,True,8,1,True,True,Isreali Arab,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+L48215.1,"Homo sapiens beta-globin (HBB) gene, with a to c allele 28 bp 5' to exon 1, (J00179 bases 61971-63802)",Homo sapiens,DNA,1832,HBB,True,9,1,True,False,Kurdish Jew,,0,VARIATION_ANNOTATION_ONLY,NOT ASSIGNED
+L48214.1,"Homo sapiens beta-globin (HBB) gene, with c to a mutation 88 bp 5' to exon 1, (J00179 bases 61971-63802)",Homo sapiens,DNA,1832,HBB,True,10,1,True,False,Kurdish Jew,,0,VARIATION_ANNOTATION_ONLY,NOT ASSIGNED
+L48213.1,"Homo sapiens beta-globin (HBB) gene, with c to t allele 90 bp 5' exon 1, (J00179 bases 61971-63802)",Homo sapiens,DNA,1832,HBB,True,9,1,True,False,Ashkenazi Jew,,0,VARIATION_ANNOTATION_ONLY,NOT ASSIGNED
+L48932.1,"Homo sapiens beta-globin (HBB) gene, with t to c mutation L114P resulting in dominant beta-thalassemia intermedia, (J00179 bases 61971-63802)",Homo sapiens,DNA,1832,HBB,True,9,1,True,True,Ashkenazi Jew,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+L48931.1,"Homo sapiens beta-globin (HBB) gene, with a one bp (c) deletion mutation FS45L at base 481, (J00179 bases 61971-63802)",Homo sapiens,DNA,1831,HBB,True,9,1,True,False,Kurdish Jew,,0,VARIATION_ANNOTATION_ONLY,NOT ASSIGNED
+L48220.1,"Homo sapiens beta-globin (HBB) gene, with a 1 bp (t) deletion mutation FS37G at bp 457 resulting in beta-thalassemia, (J00179 bases 61971-63802)",Homo sapiens,DNA,1831,HBB,True,9,1,True,True,Kurdish Jew,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+L48221.1,"Homo sapiens beta-globin (HBB) gene, with g to a mutation W37X resulting in premature stop and beta-thalassemia (J00179 bases 61971-63802)",Homo sapiens,DNA,1832,HBB,True,8,1,True,True,"Isreali Arab, Saudi Arab",,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+M36640.1,Human beta hemoglobin gene Azerbaidzhan beta-thalassemia mutant,Homo sapiens,DNA,2149,HBB,True,2,1,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+EU761578.1,"Homo sapiens mutant beta-globin (HBB) gene, complete cds",Homo sapiens,DNA,1577,HBB,True,8,5,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+EU296929.1,"Homo sapiens truncated beta-globin (HBB) gene, complete cds",Homo sapiens,DNA,704,HBB,True,8,2,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+DQ272514.1,"Homo sapiens mutant beta-globin (HBB) gene, complete cds",Homo sapiens,DNA,500,HBB,True,7,2,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+AY128651.1,"Homo sapiens beta-globin beta thalassemia variant (HBB) gene, complete sequence",Homo sapiens,DNA,630,HBB,True,5,2,True,True,,,0,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED
+AY128650.1,"Homo sapiens beta-globin beta thalassemia variant (HBB) gene, complete sequence",Homo sapiens,DNA,1783,HBB,True,11,6,True,True,,,1,VARIATION_AND_DISEASE_MENTION,NOT ASSIGNED

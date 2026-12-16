@@ -1,0 +1,3 @@
+Reference_Name,Accession,Description,Sequence_Length,Organism,Molecule_Type,Download_Date_UTC,GenBank_File,FASTA_File
+HBB_RefSeqGene,NG_059281.1,"Homo sapiens hemoglobin subunit beta (HBB), RefSeqGene (LRG_1232) on chromosome 11",10106,Homo sapiens,DNA,2026-12-15T17:04:24.070808+00:00,HBB_RefSeqGene_NG_059281.1.gb,HBB_RefSeqGene_NG_059281.1.fasta
+HBB_mRNA,NM_000518.5,"Homo sapiens hemoglobin subunit beta (HBB), mRNA",628,Homo sapiens,mRNA,2026-12-15T17:04:26.030537+00:00,HBB_mRNA_NM_000518.5.gb,HBB_mRNA_NM_000518.5.fasta

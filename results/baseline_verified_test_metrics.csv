@@ -1,0 +1,2 @@
+Dataset,Model,K_Value,Feature_Count,Accuracy,Balanced_Accuracy,Macro_F1,Weighted_F1,Benign_Precision,Benign_Recall,Benign_F1,Pathogenic_Precision,Pathogenic_Recall,Pathogenic_F1,ROC_AUC
+137 ClinVar-verified records,Random Forest,4,256,0.7631578947368421,0.46774193548387094,0.43283582089552236,0.7062058130400628,0.0,0.0,0.0,0.8055555555555556,0.9354838709677419,0.8656716417910447,0.511520737327189

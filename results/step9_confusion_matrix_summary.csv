@@ -1,0 +1,3 @@
+Model,True_Benign_Predicted_Benign,True_Benign_Predicted_Pathogenic,True_Pathogenic_Predicted_Benign,True_Pathogenic_Predicted_Pathogenic
+Baseline Random Forest,0,7,2,29
+Proposed 1D-CNN,3,4,0,31

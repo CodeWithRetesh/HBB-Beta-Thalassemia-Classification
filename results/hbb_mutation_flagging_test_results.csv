@@ -1,0 +1,39 @@
+Sample_ID,Group_ID,VariationID,True_Label,Mutation_Position_1based,Reference_Base,Alternate_Base,Mutation_Change,Pathogenic_Probability,Predicted_Label,Predicted_Classification,Decision_Threshold,Prediction_Correct
+HBB_SAMPLE_0047,GROUP_0046,3910008,0,51,T,C,T>C,0.29734665155410767,0,Benign,0.5,True
+HBB_SAMPLE_0048,GROUP_0046,439774,0,51,G,A,G>A,0.26284259557724,0,Benign,0.5,True
+HBB_SAMPLE_0049,GROUP_0046,439775,0,51,A,C,A>C,0.31119129061698914,0,Benign,0.5,True
+HBB_SAMPLE_0050,GROUP_0046,256345,0,51,C,G,C>G,0.5405869483947754,1,Beta-Thalassemia-associated Pathogenic,0.5,False
+HBB_SAMPLE_0051,GROUP_0046,869356,1,51,C,G,C>G,0.6555886268615723,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0052,GROUP_0046,869355,1,51,A,G,A>G,0.544467568397522,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0053,GROUP_0046,439146,1,51,A,C,A>C,0.5817157030105591,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0054,GROUP_0046,619686,1,51,C,A,C>A,0.6242309212684631,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0055,GROUP_0046,15438,1,51,C,T,C>T,0.5903870463371277,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0056,GROUP_0046,15332,1,51,C,G,C>G,0.6539748907089233,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0057,GROUP_0046,15241,1,51,C,T,C>T,0.5848813056945801,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0058,GROUP_0046,2664746,1,51,G,C,G>C,0.7012331485748291,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0059,GROUP_0046,15504,1,51,C,A,C>A,0.7920985817909241,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0060,GROUP_0046,15343,1,51,A,G,A>G,0.7836011648178101,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0061,GROUP_0046,15489,0,51,T,G,T>G,0.7989016771316528,1,Beta-Thalassemia-associated Pathogenic,0.5,False
+HBB_SAMPLE_0062,GROUP_0046,36305,0,51,G,C,G>C,0.7739871144294739,1,Beta-Thalassemia-associated Pathogenic,0.5,False
+HBB_SAMPLE_0063,GROUP_0046,15613,1,51,G,A,G>A,0.7265105247497559,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0065,GROUP_0046,15400,1,51,T,C,T>C,0.7727704048156738,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0066,GROUP_0046,694445,1,51,G,T,G>T,0.8247663378715515,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0067,GROUP_0046,15256,1,51,G,A,G>A,0.8224891424179077,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0068,GROUP_0046,3910010,0,51,A,G,A>G,0.8079991340637207,1,Beta-Thalassemia-associated Pathogenic,0.5,False
+HBB_SAMPLE_0069,GROUP_0046,15407,1,51,T,A,T>A,0.8163274526596069,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0071,GROUP_0046,3599785,1,51,C,T,C>T,0.7174761295318604,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0072,GROUP_0046,15546,1,51,A,C,A>C,0.8026306629180908,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0073,GROUP_0046,15406,1,51,C,A,C>A,0.8879055380821228,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0075,GROUP_0046,15251,1,51,A,G,A>G,0.8335050940513611,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0076,GROUP_0046,15402,1,51,G,A,G>A,0.8366395235061646,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0077,GROUP_0046,15405,1,51,C,T,C>T,0.8470333814620972,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0078,GROUP_0046,439782,1,51,C,T,C>T,0.8280285000801086,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0080,GROUP_0046,15408,1,51,G,T,G>T,0.875680148601532,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0081,GROUP_0046,15312,1,51,C,A,C>A,0.8046895265579224,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0083,GROUP_0046,439166,1,51,C,G,C>G,0.8709317445755005,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0084,GROUP_0046,15446,1,51,C,T,C>T,0.8611491918563843,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0085,GROUP_0046,439167,1,51,T,G,T>G,0.7520961761474609,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0086,GROUP_0046,15562,1,51,T,C,T>C,0.8312515616416931,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0087,GROUP_0046,36341,1,51,A,C,A>C,0.8392685651779175,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0088,GROUP_0046,550356,1,51,A,C,A>C,0.8942323327064514,1,Beta-Thalassemia-associated Pathogenic,0.5,True
+HBB_SAMPLE_0089,GROUP_0046,15454,1,51,C,T,C>T,0.8868461847305298,1,Beta-Thalassemia-associated Pathogenic,0.5,True

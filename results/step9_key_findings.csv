@@ -1,0 +1,10 @@
+Key_Finding,Value,Interpretation
+ClinVar-supported dataset,137 samples: 20 Benign and 117 Pathogenic,21 records without sufficient Beta-Thalassemia-specific verification were excluded.
+Proposed CNN test accuracy,89.47%,The CNN correctly classified 34 of 38 held-out samples.
+Baseline Random Forest test accuracy,76.32%,The baseline correctly classified 29 of 38 held-out samples.
+CNN improvement over Random Forest,+13.16 percentage points,The proposed CNN achieved higher accuracy on the same held-out samples.
+CNN improvement over majority reference,+7.89 percentage points,CNN accuracy exceeded the test-set majority-class reference.
+CNN Benign detection,3/7,The CNN correctly identified only part of the Benign test class.
+CNN Pathogenic detection,31/31,All Pathogenic samples in this held-out test group were identified.
+Mutation flagging,34/38 (89.47%),The mutation flagging module processed the held-out test mutation pairs.
+Independent sequence groups,6 total; 1 in held-out test partition,The small number of independent groups limits generalisation claims.

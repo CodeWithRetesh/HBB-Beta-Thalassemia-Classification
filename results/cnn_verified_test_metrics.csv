@@ -1,0 +1,2 @@
+Dataset,Model,Test_Accuracy,Test_Balanced_Accuracy,Test_Macro_F1,Test_Weighted_F1,Benign_Precision,Benign_Recall,Benign_F1,Pathogenic_Precision,Pathogenic_Recall,Pathogenic_F1,ROC_AUC,PR_AUC,Best_Epoch,Decision_Threshold
+137 ClinVar-verified records,Proposed 1D-CNN,0.8947368421052632,0.7142857142857143,0.7696969696969698,0.8768740031897928,1.0,0.42857142857142855,0.6,0.8857142857142857,1.0,0.9393939393939394,0.8064516129032258,0.9486513741648421,19,0.5

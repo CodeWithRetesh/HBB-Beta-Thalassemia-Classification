@@ -1,0 +1,3 @@
+Search_Name,Search_Query,Total_Records,Status
+HBB_Human_All,HBB[Gene] AND Homo sapiens[Organism],1352,Success
+HBB_Beta_Thalassemia,"HBB[Gene] AND Homo sapiens[Organism] AND (""beta thalassemia""[All Fields] OR ""beta-thalassemia""[All Fields] OR ""beta-thalassaemia""[All Fields])",174,Success

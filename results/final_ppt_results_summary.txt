@@ -1,0 +1,41 @@
+HBB BETA-THALASSEMIA PROJECT
+FINAL VERIFIED MODEL EVALUATION
+
+Dataset:
+ClinVar-verified samples: 137
+Benign: 20
+Pathogenic: 117
+Unverified samples excluded: 21
+Train: 61
+Validation: 38
+Test: 38
+Total independent sequence groups: 6
+Test independent groups: 1
+
+BASELINE MODEL
+Random Forest (k=4)
+Accuracy: 76.32%
+Balanced Accuracy: 46.77%
+Macro F1: 43.28%
+ROC-AUC: 51.15%
+
+PROPOSED CNN MODEL
+Accuracy: 89.47%
+Balanced Accuracy: 71.43%
+Macro F1: 76.97%
+Weighted F1: 87.69%
+ROC-AUC: 80.65%
+PR-AUC: 94.87%
+
+MUTATION FLAGGING
+Test mutations processed: 38
+Correct predictions: 34
+Flagging accuracy: 89.47%
+
+LIMITATIONS
+The dataset contains only 137 ClinVar-reviewed records.
+There are only 6 independent sequence groups.
+The held-out test partition contains one independent group.
+Benign test recall for CNN is 42.86%.
+Results are exploratory and are not external clinical validation.
+Model scores are not clinical diagnostic probabilities.

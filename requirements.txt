@@ -1,0 +1,12 @@
+﻿biopython
+ipykernel
+jupyter
+joblib
+matplotlib
+numpy
+pandas
+requests
+scikit-learn
+streamlit
+tensorflow
+tqdm

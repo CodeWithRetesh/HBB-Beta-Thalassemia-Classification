@@ -1,0 +1,2 @@
+HGVS_RefSeqGene,Beta_RCV_Count,Pathogenic_RCV_Count,Benign_RCV_Count,VUS_RCV_Count,Conflicting_RCV_Count,Reviewed_Pathogenic_Count,Reviewed_Benign_Count,Beta_Thalassemia_Clinical_Conditions,Clinical_Classifications,RCV_Accessions,Final_Clinical_Label,ML_Label,Label_Reason
+NG_059281.1:g.5041A>C,0,0,0,0,0,0,0,,,,UNASSIGNED,,No Beta-Thalassemia-specific RCV evidence.
